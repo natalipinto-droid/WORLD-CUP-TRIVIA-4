@@ -1,0 +1,1190 @@
+:root {
+  --green: #0a7e0a;;
+  --green-dark: #0a7e0a;
+  --gold: #E6B800;
+  --dark: #169103;
+  --light: #9a2929;
+  --white: #FFFFFF;
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: 'Poppins', sans-serif;
+}
+
+/* HERO */
+.hero {
+  min-height: 100vh;
+  background:
+    linear-gradient(transparent),
+    url("../imagenes/fondoestadio.jpg") center/cover no-repeat;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+
+}
+
+.hero-logo {
+  width: 120px;
+  margin-bottom: 15px;
+}
+
+.hero h1 {
+  color: var(--white);
+  font-size: 3rem;
+  font-weight: 800;
+}
+
+
+.hero p {
+  color: #ffffff;
+  margin: 15px 0 25px;
+}
+
+
+.hero-buttons {
+  display: flex;
+  gap: 15px;
+  justify-content: center;
+  flex-wrap: wrap;
+}
+.hero-buttons.secondary {
+  margin-top: 18px;
+  gap: 12px;
+}
+
+.hero-buttons.secondary .btn {
+  padding: 10px 26px;
+  font-size: 14px;
+}
+.hero-buttons-group {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.hero-buttons.secondary {
+  margin-top: 20px;
+}
+
+.logo-container {
+  width: 160px;
+  height: 160px;
+  margin: 0 auto 20px;   /* centra y da espacio abajo */
+  border-radius: 50%;
+  background:  #E6B800;
+  padding: 10px;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  box-shadow: 0 20px 40px rgba(0, 0, 0, 0.4);
+}
+.logo-container img {
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+  border-radius: 50%;
+}
+
+/* BOTONES */
+.btn {
+  padding: 14px 32px;
+  border-radius: 30px;
+  border: none;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.btn.green { background: var(--green); color: white; }
+.btn.light { background: rgb(13, 57, 69); color: #f3ebeb; }
+.btn.gold { background: var(--gold); color: #333; }
+.btn.dark { background: var(--green-dark); color: white; }
+
+.btn.outline {
+  background: transparent;
+  border: 2px solid rgb(96, 12, 12);
+  color: white;
+}
+
+/* SECCIONES */
+.section {
+  padding: 90px 10%;
+  text-align: center;
+}
+body {
+  margin: 0;
+  min-height: 100vh;
+
+  background-image:
+    url("../imagenes/fondo2.jpg"),
+    url("../imagenes/fondo2.jpg");
+
+  background-repeat: no-repeat, no-repeat;
+
+  background-position:
+    top center,
+    bottom center;
+
+  background-size:
+    100% 50%vh,
+    100% 50%vh;
+}
+
+
+
+.section-title { margin-bottom: 50px; }
+
+/* FEATURES */
+.features {
+  display: flex;
+  gap: 30px;
+  justify-content: center;
+  flex-wrap: wrap;
+}
+
+.feature-card {
+  background: rgb(255, 255, 255);
+  padding: 35px;
+  border-radius: 20px;
+  width: 280px;
+  box-shadow: 0 15px 30px rgba(0,0,0,.15);
+}
+
+/* MODOS */
+.modes { background: #0e3a99; }
+
+.mode-cards {
+  display: flex;
+  gap: 30px;
+  justify-content: center;
+  flex-wrap: wrap;
+}
+
+.mode-card {
+  width: 280px;
+  padding: 35px;
+  border-radius: 20px;
+  color: rgb(13, 71, 157);
+  position: relative;
+  overflow: hidden;
+}
+
+.mode-card.green { background: linear-gradient(135deg,#1FA463,#0E5A36); }
+.mode-card.gold { background: linear-gradient(135deg,#E6B800,#C9A000); color:#333; }
+.mode-card.dark { background: #1b1b1b; }
+
+.mode-card.bg-image {
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  position: relative;
+}
+
+.mode-card.bg-image::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: rgba(0,0,0,.45);
+  border-radius: 20px;
+}
+
+
+/* MEDIA */
+.media {
+  display: flex;
+  gap: 40px;
+  justify-content: center;
+  flex-wrap: wrap;
+}
+
+.video iframe {
+  width: 380px;
+  height: 220px;
+  border-radius: 15px;
+}
+
+.facts {
+  max-width: 350px;
+  text-align: left;
+}
+
+.fact {
+  background: rgb(47, 80, 212);
+  padding: 15px;
+  border-radius: 15px;
+  margin-bottom: 10px;
+}
+
+/* CARRUSEL */
+.facts-carousel {
+  height: 120px;
+  overflow: hidden;
+}
+
+.facts-carousel .fact {
+  animation: slide 12s infinite;
+}
+
+@keyframes slide {
+  0% { transform: translateY(0); }
+  25% { transform: translateY(-50px); }
+  50% { transform: translateY(-100px); }
+  75% { transform: translateY(-150px); }
+  100% { transform: translateY(0); }
+}
+
+/* RANKING */
+.ranking {
+  max-width: 420px;
+  margin: auto;
+}
+
+.rank {
+  background: white;
+  padding: 14px 18px;
+  border-radius: 15px;
+  margin-bottom: 10px;
+  display: flex;
+  justify-content: space-between;
+  font-weight: 600;
+  box-shadow: 0 5px 15px rgba(0,0,0,.1);
+}
+
+.rank.gold { background: linear-gradient(135deg,#E6B800,#C9A000); }
+.rank.silver { background: #d9d9d9; }
+.rank.bronze { background: #cd7f32; color: white; }
+
+/* FOOTER */
+footer {
+  background: #0e1d17;
+  color: #aaa;
+  padding: 30px;
+  text-align: center;
+}
+
+/* ANIMACIONES */
+.fade-up {
+  opacity: 0;
+  transform: translateY(40px);
+  transition: all .8s ease;
+}
+
+.fade-up.show {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+/* RESPONSIVE */
+@media (max-width: 768px) {
+  .hero h1 { font-size: 2.3rem; }
+  .video iframe { width: 100%; height: 200px; }
+}
+
+/* MODAL */
+.modal-overlay {
+  position: fixed;
+  inset: 0;
+  background: rgba(0,0,0,0.6);
+  display: none;
+  justify-content: center;
+  align-items: center;
+  z-index: 999;
+}
+
+.modal-box {
+  background: #fff;
+  width: 90%;
+  max-width: 400px;
+  border-radius: 20px;
+  padding: 25px;
+  text-align: center;
+  animation: modalIn 0.3s ease;
+}
+
+@keyframes modalIn {
+  from {
+    transform: scale(0.85);
+    opacity: 0;
+  }
+  to {
+    transform: scale(1);
+    opacity: 1;
+  }
+}
+
+.close-modal {
+  position: absolute;
+  right: 20px;
+  top: 15px;
+  font-size: 24px;
+  cursor: pointer;
+}
+
+.modal-details ul {
+  list-style: none;
+  padding: 0;
+  margin: 15px 0;
+}
+
+.modal-details li {
+  margin-bottom: 8px;
+}
+
+.modal-price {
+  margin: 15px 0;
+  font-size: 18px;
+}
+
+.modal-btn {
+  padding: 10px 25px;
+  border-radius: 20px;
+  border: none;
+  background: #0c513f;
+  color: #fff;
+  font-weight: bold;
+  cursor: pointer;
+}
+
+.modal-btn:hover {
+  background: #0f6b53;
+}
+/* ===== MODAL ===== */
+.modal {
+  display: none;
+  position: fixed;
+  inset: 0;
+  background: rgba(0,0,0,0.7);
+  z-index: 9999;
+  justify-content: center;
+  align-items: center;
+}
+
+.modal-content {
+  background: #fff;
+  padding: 30px;
+  border-radius: 20px;
+  width: 320px;
+  text-align: center;
+  animation: pop .3s ease;
+}
+
+@keyframes pop {
+  from { transform: scale(.8); opacity: 0; }
+  to { transform: scale(1); opacity: 1; }
+}
+
+.close {
+  position: absolute;
+  right: 20px;
+  top: 15px;
+  font-size: 24px;
+  cursor: pointer;
+}
+
+.price-box {
+  margin: 15px 0;
+  background: #f4f4f4;
+  padding: 10px;
+  border-radius: 10px;
+}
+
+.payments {
+  display: flex;
+  justify-content: center;
+  gap: 10px;
+  margin-bottom: 20px;
+  font-size: 14px;
+}
+
+.mode-btn.full {
+  width: 100%;
+}
+/* ===== MODOS ===== */
+.modes {
+  background: #efefef;
+}
+
+.mode-cards {
+  display: flex;
+  gap: 30px;
+  justify-content: center;
+  flex-wrap: wrap;
+}
+
+.mode-card {
+  width: 280px;
+  padding: 35px;
+  border-radius: 20px;
+  color: white;
+  text-align: center;
+  position: relative;
+  box-shadow: 0 15px 30px rgba(0,0,0,.2);
+}
+
+/* ===== FONDOS ===== */
+.bg-classic {
+  background:
+    linear-gradient(rgba(0,0,0,.55), rgba(0,0,0,.75)),
+    url("../imagenes/modo1.jpg") center/cover no-repeat;
+}
+
+.bg-tournament {
+  background:
+    linear-gradient(rgba(0,0,0,.55), rgba(0,0,0,.75)),
+    url("../imagenes/modo2.jpg") center/cover no-repeat;
+}
+
+.bg-expert {
+  background:
+    linear-gradient(rgba(0,0,0,.55), rgba(0,0,0,.75)),
+    url("../imagenes/modo3.jpg") center/cover no-repeat;
+}
+
+/* ===== BOTONES ===== */
+.mode-btn {
+  margin-top: 20px;
+  padding: 12px 28px;
+  border-radius: 30px;
+  border: none;
+  font-weight: 600;
+  cursor: pointer;
+  background: #1FA463;
+  color: white;
+  z-index: 5;
+  position: relative;
+}
+
+.mode-btn:hover {
+  transform: scale(1.05);
+}
+
+.mode-btn.full {
+  width: 100%;
+}
+
+/* ===== MODAL ===== */
+.modal {
+  display: none;
+  position: fixed;
+  inset: 0;
+  background: rgba(0,0,0,.75);
+  z-index: 9999;
+  justify-content: center;
+  align-items: center;
+}
+
+.modal-content {
+  background: white;
+  padding: 30px;
+  border-radius: 20px;
+  width: 320px;
+  text-align: center;
+  animation: pop .3s ease;
+  position: relative;
+}
+
+@keyframes pop {
+  from { transform: scale(.8); opacity: 0; }
+  to { transform: scale(1); opacity: 1; }
+}
+
+.close {
+  position: absolute;
+  right: 18px;
+  top: 12px;
+  font-size: 26px;
+  cursor: pointer;
+}
+
+.price-box {
+  background: #f4f4f4;
+  padding: 12px;
+  border-radius: 12px;
+  margin: 15px 0;
+  font-weight: 600;
+}
+
+.payments {
+  display: flex;
+  justify-content: center;
+  gap: 12px;
+  margin-bottom: 20px;
+}
+
+.input-group {
+  display: flex;
+  flex-direction: column;
+  text-align: left;
+  margin-bottom: 12px;
+}
+
+.input-group label {
+  font-size: 13px;
+  margin-bottom: 4px;
+}
+
+.input-group input {
+  padding: 10px;
+  border-radius: 10px;
+  border: 1px solid #ccc;
+  outline: none;
+}
+
+.row {
+  display: flex;
+  gap: 10px;
+}
+
+.payment-status {
+  margin-top: 12px;
+  font-weight: 600;
+  font-size: 14px;
+  text-align: center;
+}
+
+.payment-status.loading {
+  color: #E6B800;
+}
+
+.payment-status.success {
+  color: #1FA463;
+}
+
+.loader {
+  width: 24px;
+  height: 24px;
+  border: 3px solid #ddd;
+  border-top: 3px solid #1FA463;
+  border-radius: 50%;
+  animation: spin 1s linear infinite;
+  margin: 10px auto;
+}
+
+@keyframes spin {
+  to { transform: rotate(360deg); }
+}
+.modal {
+  display: none;
+  position: fixed;
+  inset: 0;
+  background: rgba(0,0,0,.75);
+  z-index: 9999;
+  justify-content: center;
+  align-items: center;
+}
+
+.modal-content {
+  position: relative;
+  z-index: 10000;
+  background: white;
+  padding: 30px;
+  border-radius: 20px;
+  width: 320px;
+  text-align: center;
+}
+
+/* 🔥 ESTO ARREGLA EL CLICK */
+.modal * {
+  pointer-events: auto;
+}
+/* ===== PARCHE CLICK MODAL ===== */
+.modal,
+.modal * {
+  pointer-events: auto !important;
+}
+
+.modal {
+  z-index: 99999 !important;
+}
+
+.modal-content {
+  position: relative;
+  z-index: 100000 !important;
+}
+
+.modal-content button {
+  position: relative;
+  z-index: 100001 !important;
+}
+
+.price-box {
+  margin: 15px 0;
+  padding: 12px;
+  background: #f5f5f5;
+  border-radius: 10px;
+  font-size: 18px;
+}
+
+.payment-methods {
+  display: flex;
+  justify-content: center;
+  gap: 12px;
+  font-size: 14px;
+  margin-bottom: 20px;
+}
+
+/* ================= MODAL ================= */
+.modal {
+  position: fixed;
+  inset: 0;
+  background: rgba(0,0,0,0.6);
+  display: none;
+  align-items: center;
+  justify-content: center;
+  z-index: 99999;
+}
+
+.modal-box {
+  background: #fff;
+  padding: 25px;
+  width: 320px;
+  border-radius: 16px;
+  text-align: center;
+  position: relative;
+}
+
+.modal-box input {
+  width: 100%;
+  padding: 10px;
+  margin: 8px 0;
+  border-radius: 8px;
+  border: 1px solid #ccc;
+}
+
+.pay-btn {
+  width: 100%;
+  padding: 12px;
+  margin-top: 10px;
+  background: #1fa463;
+  color: #fff;
+  border: none;
+  border-radius: 10px;
+  cursor: pointer;
+  font-weight: bold;
+}
+
+.pay-btn:hover {
+  background: #178a53;
+}
+
+.close {
+  position: absolute;
+  top: 10px;
+  right: 14px;
+  cursor: pointer;
+  font-size: 22px;
+}
+.trivia {
+  color: #D4AF37; /* dorado elegante */
+  font-weight: 800;
+}
+.trivia {
+  color: #D4AF37;
+  font-weight: 800;
+  letter-spacing: 1px;
+}
+/* ===== FONDO COPA PARA TODO LO DE ABAJO ===== */
+
+/* ===== FONDO CON COPAS LATERALES ===== */
+.fondo-copa {
+  background-color: transparent;
+
+  background-image: none;
+   
+  background-repeat:
+    no-repeat,
+    no-repeat;
+
+  background-position:
+    left center,
+    right center;
+
+  background-size:
+    contain,
+    contain;
+
+  padding-top: 120px;
+  padding-bottom: 120px;
+}
+
+/* ===== MODOS DE JUEGO CENTRADOS ===== */
+.modes-section {
+  width: 100%;
+  padding: 120px 10%;
+  display: flex;
+  flex-direction: column;
+  align-items: center;   /* 👈 centra todo */
+  text-align: center;
+}
+
+.modes-grid {
+  display: flex;
+  gap: 30px;
+  justify-content: center; /* 👈 centra horizontal */
+  align-items: center;
+  flex-wrap: wrap;
+  width: 100%;
+  max-width: 1100px;      /* 👈 evita que se vaya a un lado */
+}
+.mode-card {
+  width: 280px;
+  height: 200px;
+  padding: 25px;
+  border-radius: 20px;
+  color: white;
+  text-align: center;
+  position: relative;
+  overflow: hidden;
+
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-end;
+
+  box-shadow: 0 20px 40px rgba(0,0,0,.3);
+}
+.mode-card::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: rgba(0,0,0,.55);
+  z-index: 0;
+}
+.mode-card h3,
+.mode-card p,
+.mode-card button {
+  position: relative;
+  z-index: 1;
+}
+.bg-classic {
+  background: url("../imagenes/modo2.jpg") center/cover no-repeat;
+}
+
+.bg-tournament {
+  background: url("../imagenes/modo3.jpg") center/cover no-repeat;
+}
+
+.bg-expert {
+  background: url("../imagenes/modo1.jpg") center/cover no-repeat;
+}
+.mode-btn {
+  margin-top: 15px;
+  padding: 10px 26px;
+  border-radius: 30px;
+  border: none;
+  font-weight: 600;
+  cursor: pointer;
+  background: #E6B800;
+  color: #333;
+}
+
+.bg-classic .mode-btn { background: #28b82d; color: white; }
+.bg-expert .mode-btn { background: #111; color: white; }
+/* ===== RANKING FLOTANTE ===== */
+.ranking-float {
+  position: fixed;
+  top: 50%;
+  left: 20px;
+  transform: translateY(-50%);
+  width: 230px;
+  background: linear-gradient(180deg, #1d5a0e, #24740a);
+  border-radius: 18px;
+  padding: 18px;
+  color: white;
+  box-shadow: 0 20px 40px rgba(0,0,0,.4);
+  z-index: 999;
+}
+
+.ranking-float h3 {
+  text-align: center;
+  margin-bottom: 15px;
+  color: #000000;
+  font-weight: 700;
+  letter-spacing: 1px;
+}
+
+.rank-item {
+  background: rgba(255,255,255,.08);
+  padding: 10px 14px;
+  border-radius: 12px;
+  display: flex;
+  justify-content: space-between;
+  margin-bottom: 10px;
+  font-size: 14px;
+}
+
+.rank-item.gold {
+  background: linear-gradient(135deg,#E6B800,#C9A000);
+  color: #333;
+  font-weight: 700;
+}
+
+.rank-item.silver {
+  background: #d9d9d9;
+  color: #333;
+  font-weight: 600;
+}
+
+.rank-item.bronze {
+  background: #101b8c;
+  color: white;
+  font-weight: 600;
+}
+/* ===== MINI CARRUSEL ===== */
+/* ===== MINI CARRUSEL ===== */
+/* CONTENEDOR */
+.carousel {
+  width: 100%;
+  overflow: hidden;
+  height: 130px;
+}
+
+/* PISTA */
+.carousel-track {
+  display: flex;
+  width: max-content;
+  animation: scroll 18s linear infinite;
+}
+
+/* IMÁGENES (PEGADAS) */
+.carousel-track img {
+  width: 240px;
+  height: 120px;
+  object-fit: cover;
+  flex-shrink: 0;
+}
+
+/* PAUSA AL PASAR EL MOUSE */
+.carousel:hover .carousel-track {
+  animation-play-state: paused;
+}
+
+/* ANIMACIÓN REALMENTE INFINITA */
+@keyframes scroll {
+  from {
+    transform: translateX(0);
+  }
+  to {
+    transform: translateX(-50%);
+  }
+}
+
+
+/* PAUSA AL HOVER */
+.mini-carousel:hover .carousel-track {
+  animation-play-state: paused;
+}
+
+
+/* PAUSA AL HOVER */
+.mini-carousel:hover .carousel-track {
+  animation-play-state: paused;
+}
+
+
+/* ===== CÓMO FUNCIONA ===== */
+.how-it-works {
+  text-align: center;
+  padding: 80px 20px;
+}
+
+.how-it-works h2 {
+  font-size: 36px;
+  margin-bottom: 50px;
+  font-weight: 800;
+}
+
+/* Contenedor de cards */
+.how-cards {
+  display: flex;
+  justify-content: center;
+  gap: 40px;
+  flex-wrap: wrap;
+}
+
+/* Card base */
+.how-card {
+  width: 300px;
+  padding: 30px 25px;
+  border-radius: 22px;
+  background: linear-gradient(145deg, #bd9510, #1a1a1a);
+  color: #fff;
+  box-shadow: 0 0 0 transparent;
+  transition: all .35s ease;
+  position: relative;
+  overflow: hidden;
+}
+
+/* Glow animado */
+.how-card::before {
+  content: "";
+  position: absolute;
+  inset: -2px;
+  border-radius: 22px;
+  background: linear-gradient(
+    120deg,
+    transparent,
+    rgb(34, 119, 8),
+    transparent
+  );
+  opacity: 0;
+  transition: opacity .4s;
+}
+
+.how-card:hover::before {
+  opacity: 1;
+}
+
+/* Hover */
+.how-card:hover {
+  transform: translateY(-12px) scale(1.03);
+}
+
+/* Icono */
+.how-card .icon {
+  font-size: 42px;
+  margin-bottom: 15px;
+}
+
+/* Títulos */
+.how-card h3 {
+  font-size: 20px;
+  margin-bottom: 12px;
+}
+
+/* Texto */
+.how-card p {
+  font-size: 15px;
+  opacity: .9;
+}
+
+/* ===== COLORES LED ===== */
+.how-card.green {
+  box-shadow: 0 0 25px rgba(0,255,120,.25);
+}
+.how-card.green:hover {
+  box-shadow: 0 0 45px rgba(0,255,120,.6);
+}
+
+.how-card.gold {
+  box-shadow: 0 0 25px rgba(255,200,0,.25);
+}
+.how-card.gold:hover {
+  box-shadow: 0 0 45px rgba(255,200,0,.6);
+}
+
+.how-card.purple {
+  box-shadow: 0 0 25px rgba(160,80,255,.25);
+}
+.how-card.purple:hover {
+  box-shadow: 0 0 45px rgba(160,80,255,.6);
+}
+
+/* Responsive */
+@media (max-width: 900px) {
+  .how-card {
+    width: 90%;
+    max-width: 340px;
+  }
+}
+/* ===== TÍTULO DORADO PREMIUM ===== */
+.gold-title {
+  font-size: 40px; /* o 36px mínimo */
+  margin: 0;       /* MUY IMPORTANTE */
+  line-height: 1.2;
+  font-weight: 800;
+  text-align: center;
+  background: linear-gradient(
+    90deg,
+    #cfa400,
+    #ffd700,
+    #fff2a8,
+    #ffd700,
+    #cfa400
+  );
+  background-size: 300%;
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  animation: goldShine 4s linear infinite;
+  position: relative;
+}
+
+/* Brillo animado del texto */
+@keyframes goldShine {
+  0% { background-position: 0%; }
+  100% { background-position: 300%; }
+}
+
+/* Wrapper centrado real */
+.how-title-wrapper {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 30px;
+  position: relative;
+  margin: 50px 0 70px;
+}
+
+/* Copas */
+.trophy {
+  font-size: 44px;
+  animation: trophyGlow 2.5s infinite alternate;
+}
+
+/* Glow copas */
+@keyframes trophyGlow {
+  from {
+    filter: drop-shadow(0 0 8px rgba(255,215,0,.4));
+    transform: scale(1);
+  }
+  to {
+    filter: drop-shadow(0 0 20px rgba(255,215,0,.9));
+    transform: scale(1.1);
+  }
+}
+
+/* Línea dorada */
+.how-title-wrapper::after {
+  content: "";
+  position: absolute;
+  bottom: -14px;
+  width: 260px;
+  height: 4px;
+  background: linear-gradient(
+    90deg,
+    transparent,
+    #ffd700,
+    transparent
+  );
+  border-radius: 10px;
+}
+
+/* ===== BRILLITOS DORADOS ===== */
+.how-title-wrapper::before {
+  content: "";
+  position: absolute;
+  inset: -40px;
+  background-image:
+    radial-gradient(circle, rgba(255,215,0,.6) 1px, transparent 1px),
+    radial-gradient(circle, rgba(255,215,0,.4) 1px, transparent 1px);
+  background-size: 80px 80px, 120px 120px;
+  background-position: 0 0, 40px 40px;
+  opacity: .35;
+  pointer-events: none;
+  animation: sparkleMove 10s linear infinite;
+}
+
+@keyframes sparkleMove {
+  from { background-position: 0 0, 40px 40px; }
+  to { background-position: 200px 200px, 240px 240px; }
+}
+
+/* Responsive */
+@media (max-width: 600px) {
+  .trophy {
+    display: none;
+  }
+}
+/* ===== TÍTULO DORADO PREMIUM ===== */
+.gold-title {
+  font-size: 40px;
+  font-weight: 900;
+  text-align: center;
+  background: linear-gradient(
+    90deg,
+    #cfa400,
+    #ffd700,
+    #fff2a8,
+    #ffd700,
+    #cfa400
+  );
+  background-size: 300%;
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  animation: goldShine 4s linear infinite;
+  position: relative;
+}
+
+/* Brillo animado del texto */
+@keyframes goldShine {
+  0% { background-position: 0%; }
+  100% { background-position: 300%; }
+}
+
+/* Wrapper centrado real */
+.how-title-wrapper {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 30px;
+  position: relative;
+  margin: 50px 0 70px;
+}
+
+/* Copas */
+.trophy {
+  font-size: 44px;
+  animation: trophyGlow 2.5s infinite alternate;
+}
+
+/* Glow copas */
+@keyframes trophyGlow {
+  from {
+    filter: drop-shadow(0 0 8px rgba(255,215,0,.4));
+    transform: scale(1);
+  }
+  to {
+    filter: drop-shadow(0 0 20px rgba(255,215,0,.9));
+    transform: scale(1.1);
+  }
+}
+
+/* Línea dorada */
+.how-title-wrapper::after {
+  content: "";
+  position: absolute;
+  bottom: -20px;
+  width: 260px;
+  height: 4px;
+  background: linear-gradient(
+    90deg,
+    transparent,
+    #ffd700,
+    transparent
+  );
+  border-radius: 10px;
+}
+
+/* ===== BRILLITOS DORADOS ===== */
+.how-title-wrapper::before {
+  content: "";
+  position: absolute;
+  inset: -40px;
+  background-image:
+    radial-gradient(circle, rgba(255,215,0,.6) 1px, transparent 1px),
+    radial-gradient(circle, rgba(255,215,0,.4) 1px, transparent 1px);
+  background-size: 80px 80px, 120px 120px;
+  background-position: 0 0, 40px 40px;
+  opacity: .35;
+  pointer-events: none;
+  animation: sparkleMove 10s linear infinite;
+}
+
+@keyframes sparkleMove {
+  from { background-position: 0 0, 40px 40px; }
+  to { background-position: 200px 200px, 240px 240px; }
+}
+
+/* Responsive */
+@media (max-width: 600px) {
+  .trophy {
+    display: none;
+  }
+}
+.how-title-wrapper {
+  align-items: center;
+}

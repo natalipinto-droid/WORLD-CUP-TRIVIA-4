@@ -1,0 +1,204 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <title>World Cup Trivia</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/index.css">
+</head>
+<body>
+
+<!-- HERO -->
+<section class="hero">
+  <div class="hero-content fade-up">
+    <!-- LOGO -->
+    <div class="logo-container">
+      <img src="imagenes/logo.jpg" alt="World Cup Trivia Logo">
+    </div>
+
+  <h1>WORLD CUP <span class="trivia">TRIVIA</span></h1>
+
+    <p>Pon a prueba tu conocimiento del Mundial</p>
+
+  <div class="hero-buttons-group">
+
+  <div class="hero-buttons">
+    <button class="btn green" onclick="startGame()">Jugar Gratis</button>
+    <button class="btn light" onclick="goToModes()">Ver Modos</button>
+    <button class="btn outline" onclick="location.href='html/login.html'">Iniciar sesión</button>
+  </div>
+
+  <div class="hero-buttons secondary">
+    <button class="btn gold" onclick="location.href='html/ranking.html'">Ranking</button>
+    <button class="btn dark" onclick="location.href='html/torneos.html'">Torneos</button>
+    <button class="btn outline" onclick="location.href='html/registro.html'">Registrarse</button>
+  </div>
+
+</div>
+
+</section>
+<div class="carousel">
+  <div class="carousel-track">
+    <!-- BLOQUE ORIGINAL -->
+    <img src="imagenes/slide1.jpg">
+    <img src="imagenes/slide2.jpg">
+    <img src="imagenes/slide3.jpg">
+    <img src="imagenes/slide4.jpg">
+    <img src="imagenes/slide5.jpg">
+
+    <!-- BLOQUE CLON -->
+    <img src="imagenes/slide 1.jpg">
+    <img src="imagenes/slide2.jpg">
+    <img src="imagenes/slide6.jpg">
+    <img src="imagenes/slide7.jpg">
+    <img src="imagenes/slide8.jpg">
+  </div>
+</div>
+
+
+<section class="how-it-works">
+  <div class="how-title-wrapper">
+  <span class="trophy left">🏆</span>
+  <h2>COMO FUNCIONA</h2>
+  <span class="trophy right">🏆</span>
+</div>
+
+
+  <div class="how-cards">
+    <div class="how-card green">
+      <div class="icon">💡</div>
+      <h3>Responde preguntas históricas</h3>
+      <p>Demuestra tu sabiduría mundialista y suma puntos en cada partida.</p>
+    </div>
+
+    <div class="how-card gold">
+      <div class="icon">🏆</div>
+      <h3>Compite en rankings globales</h3>
+      <p>Escala posiciones y demuestra que eres el verdadero campeón.</p>
+    </div>
+
+    <div class="how-card purple">
+      <div class="icon">⚡</div>
+      <h3>Desbloquea torneos y logros</h3>
+      <p>Avanza niveles y accede a modos especiales y recompensas.</p>
+    </div>
+  </div>
+</section>
+
+<!-- ================= MODOS DE JUEGO ================= -->
+<section class="modes-section" id="modos">
+  <div class="how-title-wrapper">
+  <span class="trophy left">🏆</span>
+  <h2>MODOS DE JUEGO</h2>
+  <span class="trophy right">🏆</span>
+</div>
+
+  <div class="modes-grid">
+
+    <div class="mode-card bg-classic">
+      <h3>Modo Clásico</h3>
+      <p>10 preguntas · Gratis</p>
+      <button class="mode-btn" onclick="startClassic()">Jugar</button>
+    </div>
+
+    <div class="mode-card bg-tournament">
+      <h3>Modo Torneo</h3>
+      <p>Compite en tiempo real</p>
+      <button class="mode-btn" onclick="openModal('torneo')">Adquirir</button>
+    </div>
+
+    <div class="mode-card bg-expert">
+      <h3>Modo Experto ✨</h3>
+      <p>Solo para PREMIUM</p>
+      <button class="mode-btn" onclick="openModal('experto')">Explorar</button>
+    </div>
+
+  </div>
+</section>
+
+<!-- ================= MODAL ================= -->
+<div id="paymentModal" class="modal">
+  <div class="modal-box">
+
+    <span class="close" onclick="closeModal()">×</span>
+
+    <h3 id="modalTitle">Suscripción Premium</h3>
+    <p id="modalDesc">
+      Accede al modo Torneo y Experto por solo <strong>USD $1</strong>
+    </p>
+
+    <form id="paymentForm">
+      <input type="text" placeholder="Nombre en la tarjeta" required>
+      <input type="text" placeholder="Número de tarjeta" required>
+      <input type="text" placeholder="MM / AA" required>
+      <input type="text" placeholder="CVC" required>
+
+      <button type="submit" class="pay-btn">
+        Continuar
+      </button>
+    </form>
+
+    <p id="paymentStatus"></p>
+
+  </div>
+</div>
+
+<!-- VIDEO + CURIOSIDADES -->
+<section class="section light media">
+
+  <div class="video fade-up">
+    <iframe src="https://www.youtube.com/embed/1w7OgIMMRc4" allowfullscreen></iframe>
+  </div>
+
+  <div class="facts fade-up">
+    <h3>Curiosidades de la Copa del Mundo</h3>
+
+    <div class="facts-carousel">
+      <div class="fact">🏆 El primer Mundial se jugó en 1930 en Uruguay</div>
+      <div class="fact">🌍 El fútbol se juega profesionalmente en más de 200 países</div>
+      <div class="fact">⚽ Brasil es la selección con más títulos mundiales</div>
+      <div class="fact">🕒 Argentina vs Francia 2022 fue la final más vista</div>
+    </div>
+
+    <button class="btn gold">Ver más curiosidades</button>
+  </div>
+
+</section>
+
+
+<!-- FOOTER -->
+<footer>
+  <p>World Cup Trivia ⭐ Proyecto independiente, no afiliado ni patrocinado por FIFA</p>
+</footer>
+
+<script src="JS/main.js"></script>
+<!-- RANKING FLOTANTE -->
+<div class="ranking-float">
+  <h3>🏆 Ranking</h3>
+
+  <div class="rank-item gold">
+    <span>🥇 Freddy</span>
+    <span>1200 pts</span>
+  </div>
+
+  <div class="rank-item silver">
+    <span>🥈 Natali</span>
+    <span>980 pts</span>
+  </div>
+
+  <div class="rank-item bronze">
+    <span>🥉 Carlos</span>
+    <span>870 pts</span>
+  </div>
+
+  <div class="rank-item">
+    <span>⚽ Isabella</span>
+    <span>650 pts</span>
+  </div>
+</div>
+
+
+</body>
+</html>

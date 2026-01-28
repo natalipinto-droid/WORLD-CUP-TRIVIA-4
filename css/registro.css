@@ -1,0 +1,44 @@
+:root {
+  --dorado:#f1c40f;
+  --azul:#0b3c5d;
+  --oscuro:#077e13;
+}
+
+body {
+  height: 100vh;
+  background:
+    linear-gradient(transparent, transparent),
+    url("../imagenes/fondoestadio.jpg") center/cover;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  font-family: Arial;
+}
+
+.registro-box {
+  background: var(--oscuro);
+  padding: 40px;
+  width: 360px;
+  border-radius: 25px;
+  text-align: center;
+  box-shadow: 0 0 30px rgb(6, 61, 145);
+}
+
+h1 { color: var(--dorado); }
+
+input {
+  width: 100%;
+  padding: 12px;
+  margin: 10px 0;
+  border-radius: 8px;
+  border: none;
+}
+
+button {
+  background: var(--dorado);
+  color: black;
+  border: none;
+  padding: 12px;
+  width: 100%;
+  border-radius: 25px;
+}

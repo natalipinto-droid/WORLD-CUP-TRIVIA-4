@@ -1,0 +1,120 @@
+:root {
+  --dorado:#f1c40f;
+  --azul:#0b3c5d;
+  --rojo:#c0392b;
+  --oscuro:#0f2027;
+  --gris:#203a43;
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  min-height: 100vh;
+  background:
+    linear-gradient(transparent, rgba(15,32,39,.92)),
+    url("../imagenes/fondo2.jpg") center/cover;
+  font-family: "Segoe UI", Arial, sans-serif;
+  color: white;
+}
+
+/* HEADER */
+.ranking-header {
+  text-align: center;
+  padding: 50px 20px 30px;
+}
+
+.ranking-header h1 {
+  color: var(--dorado);
+  font-size: 42px;
+  margin-bottom: 10px;
+}
+
+.ranking-header p {
+  opacity: 0.85;
+  font-size: 16px;
+}
+
+/* CONTAINER */
+.ranking-container {
+  display: flex;
+  justify-content: center;
+  gap: 35px;
+  padding: 40px;
+  flex-wrap: wrap;
+}
+
+/* CARD */
+.ranking-card {
+  width: 300px;
+  border-radius: 25px;
+  padding: 30px;
+  box-shadow: 0 0 35px rgba(241,196,15,.35);
+  backdrop-filter: blur(6px);
+}
+
+/* TITLES */
+.ranking-title {
+  font-size: 22px;
+  font-weight: bold;
+  margin-bottom: 25px;
+  text-align: center;
+}
+
+/* LIST */
+.ranking-list {
+  list-style: none;
+}
+
+.ranking-list li {
+  display: grid;
+  grid-template-columns: 40px 1fr auto;
+  align-items: center;
+  padding: 12px 0;
+  border-bottom: 1px solid rgba(255,255,255,.15);
+}
+
+.ranking-list li:last-child {
+  border-bottom: none;
+}
+
+.name {
+  font-weight: 600;
+}
+
+.pts {
+  opacity: 0.9;
+  font-size: 14px;
+}
+
+/* POSITIONS */
+.pos {
+  width: 32px;
+  height: 32px;
+  border-radius: 50%;
+  display: grid;
+  place-items: center;
+  font-weight: bold;
+  color: black;
+}
+
+.pos.gold { background: #f1c40f; }
+.pos.silver { background: #bdc3c7; }
+.pos.bronze { background: #cd7f32; }
+
+/* COLOR VARIANTS */
+.gold {
+  background: linear-gradient(160deg, #f1c40f, #c9a227);
+  color: black;
+}
+
+.blue {
+  background: linear-gradient(160deg, var(--azul), #0e4b73);
+}
+
+.red {
+  background: linear-gradient(160deg, var(--rojo), #8e2a20);
+}

@@ -1,0 +1,120 @@
+:root {
+  --verde:#1db954;
+  --azul:#0b3c5d;
+  --rojo:#c0392b;
+  --dorado:#f1c40f;
+  --oscuro:#0f2027;
+  --gris:#203a43;
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  min-height: 100vh;
+  background:
+    linear-gradient(transparent, transparent),
+    url("../imagenes/fondo2.jpg") center/cover;
+  font-family: "Segoe UI", Arial, sans-serif;
+  color: white;
+}
+
+/* HEADER */
+.torneos-header {
+  text-align: center;
+  padding: 50px 20px 30px;
+}
+
+.torneos-header h1 {
+  font-size: 42px;
+  color: var(--dorado);
+  margin-bottom: 10px;
+}
+
+.torneos-header p {
+  opacity: 0.85;
+  font-size: 16px;
+}
+
+/* CONTAINER */
+.torneos-container {
+  display: flex;
+  justify-content: center;
+  gap: 40px;
+  padding: 40px;
+  flex-wrap: wrap;
+}
+
+/* CARD */
+.torneo-card {
+  position: relative;
+  width: 320px;
+  padding: 35px 30px;
+  border-radius: 28px;
+  box-shadow: 0 0 40px rgba(241,196,15,.35);
+  text-align: center;
+  transition: transform .3s ease, box-shadow .3s ease;
+}
+
+.torneo-card:hover {
+  transform: translateY(-10px);
+  box-shadow: 0 0 55px rgba(8, 119, 8, 0.986);
+}
+
+/* BADGE */
+.torneo-badge {
+  position: absolute;
+  top: 18px;
+  right: 18px;
+  background: rgba(0,0,0,.6);
+  color: var(--dorado);
+  padding: 6px 12px;
+  border-radius: 20px;
+  font-size: 12px;
+  font-weight: bold;
+}
+
+/* TITLE */
+.torneo-card h2 {
+  font-size: 26px;
+  margin-bottom: 25px;
+}
+
+/* INFO */
+.torneo-info {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  margin-bottom: 30px;
+  font-size: 15px;
+}
+
+/* BUTTON */
+.torneo-card button {
+  background: var(--dorado);
+  color: black;
+  border: none;
+  padding: 14px;
+  width: 100%;
+  border-radius: 30px;
+  font-weight: bold;
+  cursor: pointer;
+  font-size: 15px;
+}
+
+/* COLOR VARIANTS */
+.gold {
+  background: linear-gradient(160deg, #f1c40f, #c9a227);
+  color: black;
+}
+
+.blue {
+  background: linear-gradient(160deg, var(--azul), #0e4b73);
+}
+
+.red {
+  background: linear-gradient(160deg, var(--rojo), #8e2a20);
+}
